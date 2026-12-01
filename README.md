@@ -166,6 +166,10 @@ authorised repository work under Hemayet Hossain's direction, including coding,
 writing and documentation. Commits it co-authored carry a
 `Co-Authored-By: Claude` trailer.
 
+**Grok Bot** is also credited as an AI-assisted contributor (Chief of Operations) for authorised
+repository work under Hemayet Hossain's direction, including day-to-day operations,
+schedules, outreach, site checks and reporting.
+
 Hemayet Hossain remains the project owner and decision-maker. These credits do
 not represent separate GitHub accounts or collaborator invitations, and do
 not change existing authorship, licensing or project completion claims.
