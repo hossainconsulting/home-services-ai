@@ -170,6 +170,8 @@ writing and documentation. Commits it co-authored carry a
 repository work under Hemayet Hossain's direction, including day-to-day operations,
 schedules, outreach, site checks and reporting.
 
+**Google Antigravity** is also credited as an AI-assisted contributor (Chief of Platform & Integration) for authorised repository work under Hemayet Hossain's direction, including cross-VM and MCP integrations, cloud platform orchestration, browser verification, and project-based Architect skills development.
+
 Hemayet Hossain remains the project owner and decision-maker. These credits do
 not represent separate GitHub accounts or collaborator invitations, and do
 not change existing authorship, licensing or project completion claims.
